@@ -1,0 +1,6 @@
+node_modules
+.env
+.vercel
+bengal-voyage-firebase-admin.json
+
+bengal-voyage-firebase-admin.json 
